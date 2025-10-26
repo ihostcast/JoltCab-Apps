@@ -1,0 +1,29 @@
+{
+  "name": "joltcab-mobile-apps",
+  "version": "1.0.0",
+  "description": "JoltCab Mobile Applications - User and Provider Apps for Android, iOS, and Windows",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "user:android": "cd apps/user-app && npm run android",
+    "user:ios": "cd apps/user-app && npm run ios",
+    "user:web": "cd apps/user-app && npm run web",
+    "provider:android": "cd apps/provider-app && npm run android",
+    "provider:ios": "cd apps/provider-app && npm run ios",
+    "provider:web": "cd apps/provider-app && npm run web",
+    "install:all": "npm install && cd apps/user-app && npm install && cd ../provider-app && npm install",
+    "clean": "rm -rf node_modules apps/*/node_modules packages/*/node_modules"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "joltcab",
+    "ride-sharing",
+    "mobile"
+  ],
+  "author": "JoltCab Team",
+  "license": "MIT"
+}
